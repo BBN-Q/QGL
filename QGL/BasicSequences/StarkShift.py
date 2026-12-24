@@ -31,7 +31,7 @@ def StarkSpectroscopy(qubit: Channels.LogicalChannel,
         Amplitude of the measurement pulse. Valid range: [0.0, 1.0].
     delay : float, optional
         Delay between end of spectroscopy pulse and start of MEAS (seconds)
-    lengths : int/float, optional
+    length : int/float, optional
         Total length of cavity displacement pulse (seconds).  4 ns minimum.
     showPlot : boolean, optional
         Whether to plot
@@ -110,12 +110,12 @@ def StarkEcho(qubit: Channels.LogicalChannel,
         Logical channel for the Hahn echo
     measurement : bbndb.qgl.Measurement
         Measurement channel of the qubit
-    amplitude : int/float iterable
+    amplitudes : int/float iterable
         Amplitude(s) of cavity displacement pulse. Valid range: [0.0, 1.0].
     delays : int/float iterable
         Delay between end of spectroscopy pulse and start of MEAS (seconds)
     wait : int/float, optional
-        Hahn echo delays - the t in 90-t-180-t-180 (seconds)
+        Hahn echo delays - the t in 90-t-180-t-180
         (seconds).  4 ns minimum.
     periods : int, optional
         Number of artificial oscillations

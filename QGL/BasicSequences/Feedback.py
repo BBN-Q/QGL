@@ -25,7 +25,7 @@ def qreset(qubits: Channels.LogicalChannel,
     qubits : Channels.LogicalChannel tuple
         A hashable (immutable) tuple of qubits to reset
     signVec : boolean tuple
-        A hashable (immutable) tuple of binary values from the compairison
+        A hashable (immutable) tuple of binary values from the comparison
         register indicating the measured state of each qubit in the register
         before reset.
     measDelay : int/float
@@ -89,7 +89,7 @@ def Reset(qubits: Iterable[Channels.LogicalChannel],
           reg_size: int = None,
           TDM_map: Iterable[Union[int,bool]]=None) -> str:
     """
-    Preparation, simultanoeus reset, and measurement of an arbitrary number
+    Preparation, simultaneous reset, and measurement of an arbitrary number
     of qubits
 
     Parameters
@@ -97,7 +97,7 @@ def Reset(qubits: Iterable[Channels.LogicalChannel],
     qubits : Channels.LogicalChannel tuple
         A hashable (immutable) tuple of qubits to reset
     measDelay : int/float, optional
-        Delay after measurement before performing the LOADCMP compairison with
+        Delay after measurement before performing the LOADCMP comparison with
         value in the register (seconds)
     signVec : boolean tuple, optional
         conditions for feedback. Tuple of 0 (flip if signal is above threshold) and 1 (flip if below) for each qubit. Default = 0 for all qubits
@@ -106,7 +106,7 @@ def Reset(qubits: Iterable[Channels.LogicalChannel],
     showPlot : boolean, optional
         Whether to plot
     measChans : LogicalChannel tuple, optional
-        A hashable (immutable) tuple of qubits to measured.
+        A hashable (immutable) tuple of qubits to be measured.
     add_cals : boolean, optional
         Whether to append calibration pulses to the end of the sequence
     calRepeats : int, optional
@@ -200,7 +200,7 @@ def BitFlip3(data_qs: Iterable[Channels.LogicalChannel],
         Default = None.
     nrounds: int, optional
         Number of consecutive measurements
-    measDelay : int/float, optional
+    meas_delay : int/float, optional
         Delay between syndrome check rounds (seconds)
     add_cals : boolean, optional
         Whether to append calibration pulses to the end of the sequence
@@ -284,9 +284,9 @@ def MajorityVoteN(qubits: Iterable[Channels.LogicalChannel],
         Number of consecutive measurements
     prep : boolean iterable, optional
         Array of binary values mapping X(q) pulses to the list of qubits
-        proivided. Ex: (q1,q2), prep=(1,0) -> would apply a pi pulse to q1
+        provided. Ex: (q1,q2), prep=(1,0) -> would apply a pi pulse to q1
         before the majority vote measurement. Default = []
-    measDelay : int/float, optional
+    meas_delay : int/float, optional
         Delay between syndrome check rounds (seconds)
     add_cals : boolean, optional
         Whether to append calibration pulses to the end of the sequence
