@@ -75,7 +75,7 @@ def RabiWidth(qubit: Channels.LogicalChannel,
         Phase of the Rabi pulse (radians). Default = 0.
     shape_fun : function, optional
         Pulse shape to use for the RabiWidth experiments.  Some useful ones are
-        avaliable in QGL.PulseShapes but you can write your own.  See those in
+        available in QGL.PulseShapes but you can write your own.  See those in
         QGL.PulseShapes for examples.
     showPlot : boolean, optional
         Whether to plot
@@ -88,7 +88,7 @@ def RabiWidth(qubit: Channels.LogicalChannel,
 
     Examples
     --------
-    >>> mf = Rabiwidth(q1, np.linspace(20.0e-9, 2020.0e-9, 101));
+    >>> mf = RabiWidth(q1, np.linspace(20.0e-9, 2020.0e-9, 101));
     Compiled 101 sequences.
     >>> mf
     '/path/to/exp/exp-meta.json'
@@ -132,10 +132,10 @@ def RabiAmp_NQubits(qubits: Iterable[Channels.LogicalChannel],
         Whether to plot
     shape_fun : function, optional
         Pulse shape to use for the RabiWidth experiments.  Some useful ones are
-        avaliable in QGL.PulseShapes but you can write your own.  See those in
+        available in QGL.PulseShapes but you can write your own.  See those in
         QGL.PulseShapes for examples.
     measChans : Channels.LogicalChannel tuple, optional
-        A hashable (immutable) tuple of qubits to measured.
+        A hashable (immutable) tuple of qubits to be measured.
     add_cals : boolean, optional
         Whether to append calibration pulses to the end of the sequence
     calRepeats : int, optional

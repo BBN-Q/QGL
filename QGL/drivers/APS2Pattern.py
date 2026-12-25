@@ -1628,7 +1628,7 @@ def replace_instructions(filename, instructions):
 
 def display_decompiled_file(filename, tdm = False):
     """
-    Display all the decomplied instructions from a .aps2 file as
+    Display all the decompiled instructions from a .aps2 file as
     {instructions #}{instruction value in 16 bit hex}{decompiled instruction}
     """
     raw = raw_instructions(filename)
@@ -1636,7 +1636,7 @@ def display_decompiled_file(filename, tdm = False):
 
 def display_decompiled_instructions(raw, tdm = False, display_op_codes = True):
     """
-    Display the decomplied instructions from their packed, 16 bit values
+    Display the decompiled instructions from their packed, 16 bit values
     {instructions #}{instruction value in 16 bit hex}{decompiled instruction}
     """
     cmds = decompile_instructions(raw, tdm)
